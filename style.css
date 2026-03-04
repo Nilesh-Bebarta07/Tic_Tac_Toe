@@ -1,0 +1,89 @@
+  * {
+            margin: 0px;
+            padding: 0px;
+            background-color: aqua;
+        }
+
+        .border {
+            margin: 0px;
+          /*   height: 85vh;
+            width: 100vw; */
+            display: flex;
+            padding: 0px;
+            display: flex;
+            /* place-content: center; */
+            justify-content: center;
+            align-items: center;
+        }
+
+        .header {
+            font-size: 50px;
+            text-align: center;
+            position: relative;
+            top: 20px;
+            margin-bottom: 70px;
+        }
+
+        #headerin {
+            font-size: 20px;
+
+        }
+
+        .container {
+            display: flex;
+            background-color: rgb(72, 72, 73);
+            height: calc(400px - 40px);
+            width: calc(400px - 40px);
+            flex-wrap: wrap;
+            /* justify-content: center;
+            align-items: center; */
+            /* border-radius: 30px; */
+        }
+
+        .box {
+            /* background-color: brown; */
+            height: 100px;
+            width: 100px;
+            gap: 2px;
+            margin: 15px;
+            margin-top: 0px;
+            /* border-radius:  */
+        }
+        .box:hover{
+            background-color: white;
+            /* box-shadow: 20px 20px 2px 2px white inset; */
+            /* transition: background-color 0.5s ease; */
+        }
+        .box1 {
+            margin-left: 0px;
+        }
+        .box2{
+            
+        } 
+
+        
+        .box3 {
+             margin-right: 0px;
+        }
+        .box4 {
+            margin-top: 15px;
+            margin-left: 0px;
+        }
+        .box5 {
+            margin-top: 15px;
+        }
+        .box6 {
+            margin-top: 15px;
+             margin-right: 0px;
+        }
+        .box7 {
+            margin-top: 15px;
+            margin-left: 0px;
+        }
+        .box8 {
+            margin-top: 15px;
+        }
+        .box9 {
+            margin-top: 15px;
+             margin-right: 0px;
+        }
